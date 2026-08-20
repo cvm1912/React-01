@@ -1,0 +1,37 @@
+
+
+
+.navbar{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 30px;
+   background-color: rgb(1, 1, 1);
+}
+
+
+.left h1{
+    color:white
+}
+
+.right ul {
+  display: flex;
+  gap: 40px;
+  margin-right: 20px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.right ul a{
+    list-style-type: none;
+    color:aliceblue;
+    text-decoration: none;
+}
+
+.right ul a:hover{
+    color:rgb(91, 177, 253);
+}
+
+
+
+
